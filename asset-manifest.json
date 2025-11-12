@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/mjtechsolution/static/css/main.44f6ed01.css",
-    "main.js": "/mjtechsolution/static/js/main.e3b96f2d.js",
+    "main.js": "/mjtechsolution/static/js/main.281da1e7.js",
     "static/js/453.0d91fb15.chunk.js": "/mjtechsolution/static/js/453.0d91fb15.chunk.js",
     "static/media/imm.png": "/mjtechsolution/static/media/imm.dce462b489a4e00b9fd2.png",
     "static/media/photo (39).jpeg": "/mjtechsolution/static/media/photo (39).d82a94fb653b8f071dfd.jpeg",
@@ -51,11 +51,11 @@
     "static/media/img (3).jpeg": "/mjtechsolution/static/media/img (3).6c7eb822f2943542e25e.jpeg",
     "index.html": "/mjtechsolution/index.html",
     "main.44f6ed01.css.map": "/mjtechsolution/static/css/main.44f6ed01.css.map",
-    "main.e3b96f2d.js.map": "/mjtechsolution/static/js/main.e3b96f2d.js.map",
+    "main.281da1e7.js.map": "/mjtechsolution/static/js/main.281da1e7.js.map",
     "453.0d91fb15.chunk.js.map": "/mjtechsolution/static/js/453.0d91fb15.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.44f6ed01.css",
-    "static/js/main.e3b96f2d.js"
+    "static/js/main.281da1e7.js"
   ]
 }
